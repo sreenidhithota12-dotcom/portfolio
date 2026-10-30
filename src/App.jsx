@@ -122,7 +122,7 @@ export default function App() {
         <div className="hero-orbit orbit-one"></div><div className="hero-orbit orbit-two"></div>
         <p className="hero-kicker"><span></span> Open to software and AI/ML internships</p>
         <h1 id="hero-title">I build reliable software and <em>intelligent systems.</em></h1>
-        <p className="hero-copy">I'm Sreenidhi Thota, a Computer Science Engineering student at CBIT turning ideas into deployed full-stack applications and practical machine learning products.</p>
+        <p className="hero-copy">I'm Sreenidhi Thota, a CSE-AIML student at CBIT turning ideas into deployed full-stack applications and practical machine learning products.</p>
         <div className="hero-actions">
           <a className="button button-primary" href="#projects">
             Explore my work <ArrowIcon />
