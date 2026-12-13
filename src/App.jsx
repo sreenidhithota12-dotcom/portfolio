@@ -31,8 +31,8 @@ const projects = [
       "Recruitment updates and application links"
     ],
     stack: ["MongoDB", "Express.js", "React", "Node.js"],
-    github: "YOUR_HIREPATH_GITHUB_URL",
-    live: "YOUR_HIREPATH_DEPLOYMENT_URL"
+    github: "https://github.com/sreenidhithota12-dotcom/HirePath-MERN",
+    live: "https://hirepath-frontend.vercel.app/"
   },
   {
     index: "03", title: "Student Performance Predictor", eyebrow: "Machine learning web app",
