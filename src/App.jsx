@@ -20,14 +20,29 @@ const projects = [
     live: "https://siblings-kitchen.onrender.com/"
   },
   {
-    index: "02", title: "Student Performance Predictor", eyebrow: "Machine learning web app",
+    index: "02",
+    title: "HirePath",
+    eyebrow: "MERN-stack placement portal",
+    description: "A placement portal that connects students and faculty, streamlining recruitment updates and company eligibility tracking.",
+    highlights: [
+      "Student and faculty dashboards",
+      "Company eligibility management",
+      "Branch and CGPA-based criteria",
+      "Recruitment updates and application links"
+    ],
+    stack: ["MongoDB", "Express.js", "React", "Node.js"],
+    github: "YOUR_HIREPATH_GITHUB_URL",
+    live: "YOUR_HIREPATH_DEPLOYMENT_URL"
+  },
+  {
+    index: "03", title: "Student Performance Predictor", eyebrow: "Machine learning web app",
     description: "An end-to-end ML pipeline that compares predictive models and delivers real-time student-performance predictions through Streamlit.",
     highlights: ["Preprocessing & PCA", "Cross-validation", "Real-time predictions"],
     stack: ["Python", "Scikit-learn", "Streamlit"],
     github: "https://github.com/sreenidhithota12-dotcom/StudentPerformanceProject", live: "https://studentperformanceproject-n6urwuhsvahcbvpifuqmon.streamlit.app/"
   },
   {
-    index: "03", title: "A* Maze Solver", eyebrow: "AI search visualizer",
+    index: "04", title: "A* Maze Solver", eyebrow: "AI search visualizer",
     description: "An interactive pathfinding visualizer that uses A* search and the Manhattan-distance heuristic to find optimal routes through grid mazes.",
     highlights: ["A* search", "Optimal pathfinding", "Exploration visualization"],
     stack: ["Python", "Tkinter", "Artificial Intelligence"],
