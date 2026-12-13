@@ -184,7 +184,7 @@ export default function App() {
       <section id="credentials" className="section credentials-section">
         <SectionHeading label="04 / Credentials" title="Progress beyond the classroom." />
         <div className="credentials-grid">
-          <article className="credential-card accent-card"><span>Problem solving</span><strong>300+</strong><h3>LeetCode problems solved</h3><p>Data structures, algorithms, dynamic programming, graphs, binary search, and SQL.</p><a href="https://leetcode.com/u/SREENIDHI_THOTA/" target="_blank" rel="noreferrer">View profile <ArrowIcon /></a></article>
+          <article className="credential-card accent-card"><span>Problem solving</span><strong>350+</strong><h3>LeetCode problems solved</h3><p>Data structures, algorithms, dynamic programming, graphs, binary search, and SQL.</p><a href="https://leetcode.com/u/SREENIDHI_THOTA/" target="_blank" rel="noreferrer">View profile <ArrowIcon /></a></article>
           <a
             className="credential-card credential-link"
             href="https://drive.google.com/file/d/1M_izXgY0Nr4SooHdOgT_LCZ_DYTjU3LS/view?usp=sharing"
