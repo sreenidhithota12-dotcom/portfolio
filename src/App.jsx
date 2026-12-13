@@ -31,6 +31,7 @@ const projects = [
       "Recruitment updates and application links"
     ],
     stack: ["MongoDB", "Express.js", "React", "Node.js"],
+    image: "/hirepath-preview.png",
     github: "https://github.com/sreenidhithota12-dotcom/HirePath-MERN",
     live: "https://hirepath-frontend.vercel.app/"
   },
