@@ -145,7 +145,7 @@ export default function App() {
 
           <a
             className="button button-secondary"
-            href="/Sreenidhi_Thota_Resume.pdf"
+            href="https://drive.google.com/file/d/1xuDXqcwUjcsxE7l-_HjPfvooAmmmVvw7/view?usp=sharing"
             target="_blank"
             rel="noreferrer"
           >
@@ -159,7 +159,7 @@ export default function App() {
             Contact me
           </a>
         </div>
-        <div className="hero-meta" aria-label="Highlights"><div><strong>9.01</strong><span>CGPA / 10</span></div><div><strong>300+</strong><span>LeetCode problems</span></div><div><strong>3</strong><span>Major projects</span></div></div>
+        <div className="hero-meta" aria-label="Highlights"><div><strong>9.01</strong><span>CGPA / 10</span></div><div><strong>350+</strong><span>LeetCode problems</span></div><div><strong>3</strong><span>Major projects</span></div></div>
       </section>
 
       <section id="about" className="section about-section">
